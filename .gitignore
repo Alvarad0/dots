@@ -1,0 +1,16 @@
+# Local secrets - NEVER commit these
+.env.local
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Neovim
+nvim/plugin/
+nvim/.luarc.json
