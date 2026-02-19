@@ -34,6 +34,8 @@ local plugin_specs = {
   { import = "plugins.flash" },
   { import = "plugins.which-key" },
   { import = "plugins.neo-tree" },
+  { import = "plugins.smear_cursor" },
+  { import = "plugins.vim-visual-multi" },
 }
 
 require("lazy").setup(plugin_specs, {

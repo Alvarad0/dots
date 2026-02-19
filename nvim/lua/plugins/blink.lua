@@ -11,8 +11,10 @@ return {
         ["<C-e>"] = { "hide" },
         ["<CR>"] = { "accept", "fallback" },
         ["<Tab>"] = { "accept", "fallback" },
-        ["<C-j>"] = { "select_next", "fallback" },
-        ["<C-k>"] = { "select_prev", "fallback" },
+
+        ["<Down>"] = { "select_next", "fallback" },
+        ["<Up>"] = { "select_prev", "fallback" },
+        ["<Left>"] = { "hide", "fallback" },
         ["<C-b>"] = { "scroll_documentation_up", "fallback" },
         ["<C-f>"] = { "scroll_documentation_down", "fallback" },
         ["<C-n>"] = { "snippet_forward", "fallback" },

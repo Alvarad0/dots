@@ -105,7 +105,7 @@ fi
 # fi
 
 export PROJECT_PATHS="/mnt/c/Users/Developer/Documents"
-export FZF_DEFAULT_COMMAND="fd --hidden --strip-cwd-prefix --exclude .git"
+export FZF_DEFAULT_COMMAND="fd --hidden --strip-cwd-prefix --exclude .git --exclude node_modules"
 export FZF_DEFAULT_T_COMMAND="$FZF_DEFAULT_COMMAND"
 export FZF_ALT_COMMAND="fd --type=d --hidden --strip-cwd-prefix --exlude .git"
 
@@ -143,9 +143,10 @@ alias d="docker"
 alias co="sftp -i ${PATH_COSACO}"
 alias h='cd $HOME'
 alias notes='/mnt/c/Users/Developer/Documents/mind/mindNextcloud/notes'
+alias dots="/mnt/c/Users/Developer/Documents/DevAlvarado/dots"
 alias o="opencode"
-alias fzfbat='fzf --preview="bat --theme=gruvbox-dark --color=always {}"'
-alias fzfnvim='nvim $(fzf --preview="bat --theme=gruvbox-dark --color=always {}")'
+alias fb='fzf --preview="bat --theme=gruvbox-dark --color=always {}"'
+alias fn='nvim $(fzf --preview="bat --theme=gruvbox-dark --color=always {}")'
 
 setopt NO_NOMATCH
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
