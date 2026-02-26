@@ -125,6 +125,7 @@ export FZF_ALT_COMMAND="fd --type=d --hidden --strip-cwd-prefix --exlude .git"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias ds="docker start next -i"
 alias d3="docker start next_n3 -i"
+alias lab="docker start next_n3Lab -i"
 alias sys="ssh ${SSH_SYS}"
 alias crt="ssh ${SSH_CRT}"
 alias root="ssh ${SSH_ROOT}"
@@ -173,3 +174,4 @@ export PATH=/home/developer/.opencode/bin:$PATH
 # LS_COLORS - Vesper theme (naranja #FFC799)
 export LS_COLORS="di=38;2;255;199;153:ow=38;2;255;199;153:tw=38;2;255;199;153"
 
+export PATH="$PATH:/opt/mssql-tools18/bin"

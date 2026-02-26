@@ -36,6 +36,8 @@ local plugin_specs = {
   { import = "plugins.neo-tree" },
   { import = "plugins.smear_cursor" },
   { import = "plugins.vim-visual-multi" },
+  { import = "plugins.obsidian" },
+
 }
 
 require("lazy").setup(plugin_specs, {
